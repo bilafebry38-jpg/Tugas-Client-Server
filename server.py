@@ -8,6 +8,7 @@ server.bind((HOST, PORT))
 server.listen()
 
 print("Server menunggu koneksi...")
+print("Program Echo Server menggunakan TCP")
 
 conn, addr = server.accept()
 print("Client terhubung:", addr)
