@@ -1,0 +1,29 @@
+CATATAN PENGUJIAN PROGRAM
+ECHO CLIENT-SERVER MENGGUNAKAN TCP
+
+1. Tujuan Pengujian
+Pengujian dilakukan untuk memastikan bahwa program client dan server dapat terhubung serta melakukan komunikasi menggunakan protokol TCP.
+
+2. Lingkungan Pengujian
+Bahasa Pemrograman : Python
+Editor              : Visual Studio Code
+Protokol            : TCP
+IP Address          : 127.0.0.1
+Port                : 5000
+
+3. Hasil Pengujian
+
+Pengujian 1:
+Client mengirim pesan: Halo Server
+Server menerima pesan: Halo Server
+Client menerima balasan: Halo Server
+Hasil: Berhasil
+
+Pengujian 2:
+Client mengirim pesan: Apa kabar?
+Server menerima pesan: Apa kabar?
+Client menerima balasan: Apa kabar?
+Hasil: Berhasil
+
+4. Kesimpulan
+Berdasarkan hasil pengujian, program Echo Client-Server berhasil melakukan komunikasi menggunakan protokol TCP. Server dapat menerima pesan dari client dan mengirimkan kembali pesan yang sama.

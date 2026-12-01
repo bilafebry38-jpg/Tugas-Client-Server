@@ -1,0 +1,137 @@
+DESAIN JARINGAN KOMPUTER
+PROYEK ECHO CLIENT-SERVER MENGGUNAKAN TCP
+
+1. Tujuan Desain Jaringan
+
+Desain jaringan ini dibuat untuk menggambarkan komunikasi
+antarperangkat dalam sebuah jaringan komputer. Rancangan
+menggunakan pembagian jaringan berdasarkan VLAN dan
+pengalamatan IP agar komunikasi perangkat dapat diatur
+dengan lebih terstruktur.
+
+2. Komponen Jaringan
+
+- Router
+- Switch
+- Server
+- Komputer Client
+- Kabel jaringan
+
+3. Teknologi yang Digunakan
+
+- IPv4
+- Subnetting
+- VLAN
+- DHCP
+- DNS
+- NAT
+- Routing
+
+4. Topologi Jaringan
+
+Topologi jaringan akan dibuat menggunakan model
+star (bintang), dengan switch sebagai pusat koneksi
+perangkat dan router sebagai penghubung antarjaringan.
+
+5. Pembagian VLAN
+
+VLAN 10 - Administrasi
+Digunakan untuk mengelompokkan komputer bagian administrasi.
+
+VLAN 20 - Akademik
+Digunakan untuk mengelompokkan komputer bagian akademik.
+
+VLAN 30 - Keuangan
+Digunakan untuk mengelompokkan komputer bagian keuangan.
+
+Setiap VLAN memiliki jaringan IP yang berbeda.
+Komunikasi antar-VLAN akan diatur menggunakan router.
+
+6. Pengalamatan IP Address dan Subnetting
+
+VLAN 10 - Administrasi
+Network Address : 192.168.10.0/24
+Subnet Mask     : 255.255.255.0
+Gateway         : 192.168.10.1
+
+VLAN 20 - Akademik
+Network Address : 192.168.20.0/24
+Subnet Mask     : 255.255.255.0
+Gateway         : 192.168.20.1
+
+VLAN 30 - Keuangan
+Network Address : 192.168.30.0/24
+Subnet Mask     : 255.255.255.0
+Gateway         : 192.168.30.1
+
+7. Pengaturan DHCP
+
+DHCP digunakan untuk memberikan alamat IP secara otomatis
+kepada komputer client.
+
+Pembagian alamat DHCP:
+
+VLAN 10:
+Gateway       : 192.168.10.1
+Rentang IP    : 192.168.10.21 - 192.168.10.254
+
+VLAN 20:
+Gateway       : 192.168.20.1
+Rentang IP    : 192.168.20.21 - 192.168.20.254
+
+VLAN 30:
+Gateway       : 192.168.30.1
+Rentang IP    : 192.168.30.21 - 192.168.30.254
+
+8. Pengaturan DNS
+
+DNS (Domain Name System) berfungsi menerjemahkan nama
+domain menjadi alamat IP.
+
+DNS digunakan untuk mempermudah perangkat mengakses
+layanan jaringan menggunakan nama domain.
+
+Pada rancangan ini, server DNS direncanakan menggunakan
+alamat IP 192.168.10.10.
+
+9. Pengaturan NAT
+
+NAT (Network Address Translation) digunakan untuk
+menerjemahkan alamat IP privat menjadi alamat IP publik
+ketika perangkat mengakses jaringan internet.
+
+NAT diterapkan pada router yang menghubungkan jaringan
+lokal dengan jaringan luar atau internet.
+
+10. Pengaturan Routing
+
+Routing merupakan proses menentukan jalur pengiriman
+data dari satu jaringan menuju jaringan lainnya.
+
+Pada rancangan ini digunakan metode Inter-VLAN Routing
+dengan teknik Router-on-a-Stick.
+
+Router mengatur komunikasi antara VLAN 10, VLAN 20,
+dan VLAN 30 melalui satu koneksi trunk ke switch.
+
+11. Pengalamatan Server
+
+Nama Perangkat : Echo Server
+IP Address    : 192.168.10.10
+Subnet Mask   : 255.255.255.0
+Gateway       : 192.168.10.1
+Port Program  : 5000
+Protokol      : TCP
+
+12. Kesimpulan
+
+Rancangan jaringan menggunakan tiga VLAN dengan
+pengalamatan IPv4 yang berbeda.
+
+DHCP digunakan untuk memberikan alamat IP secara
+otomatis, DNS untuk menerjemahkan nama domain,
+NAT untuk akses jaringan luar, dan routing untuk
+menghubungkan jaringan antar-VLAN.
+
+Rancangan ini mendukung konsep komunikasi client-server
+menggunakan protokol TCP.

@@ -1,0 +1,19 @@
+PEMBAGIAN KONTRIBUSI ANGGOTA KELOMPOK
+
+Judul Proyek:
+Echo Client-Server Menggunakan Protokol TCP
+
+1. Anggota 1
+Nama  : [Nabila Febriyana]
+Tugas : Pembuatan program server dan pengujian komunikasi server.
+
+2. Anggota 2
+Nama  : [Dinda Anggreni]
+Tugas : Pembuatan program client dan pengujian komunikasi client.
+
+3. Anggota 3
+Nama  : [Ananda Syahfitri]
+Tugas : Dokumentasi program, pencatatan hasil pengujian, dan penyusunan laporan.
+
+Catatan:
+Setiap anggota kelompok ikut memahami program, melakukan pemeriksaan hasil pekerjaan, dan berpartisipasi dalam persiapan presentasi.
