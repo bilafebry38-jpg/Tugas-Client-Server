@@ -1,0 +1,21 @@
+CATATAN PENGGUNAAN ARTIFICIAL INTELLIGENCE (AI)
+
+Judul Proyek: Echo Client-Server Menggunakan Protokol TCP
+
+1. Tujuan Penggunaan AI
+AI digunakan sebagai alat bantu dalam memahami materi jaringan komputer dan membantu proses pengerjaan proyek.
+
+2. Bentuk Penggunaan AI
+AI digunakan untuk membantu:
+- Memahami konsep komunikasi client-server menggunakan TCP.
+- Menjelaskan fungsi kode Python pada program Echo Client-Server.
+- Membantu menyusun dan memeriksa dokumentasi desain jaringan.
+- Membantu menyusun catatan hasil pengujian.
+- Memahami pengalamatan IP, subnetting, VLAN, dan routing.
+- Membantu memeriksa kesesuaian dokumentasi dengan hasil simulasi Cisco Packet Tracer.
+
+3. Peran Anggota Kelompok
+Seluruh hasil bantuan AI diperiksa dan dipahami kembali oleh anggota kelompok. Pengujian program dan simulasi jaringan dilakukan untuk memastikan hasil pekerjaan sesuai dengan rancangan.
+
+4. Kesimpulan
+AI digunakan sebagai alat bantu pembelajaran dan penyelesaian proyek, bukan sebagai pengganti pemahaman maupun tanggung jawab anggota kelompok.

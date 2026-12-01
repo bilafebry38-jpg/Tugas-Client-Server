@@ -25,5 +25,11 @@ Server menerima pesan: Apa kabar?
 Client menerima balasan: Apa kabar?
 Hasil: Berhasil
 
-4. Kesimpulan
-Berdasarkan hasil pengujian, program Echo Client-Server berhasil melakukan komunikasi menggunakan protokol TCP. Server dapat menerima pesan dari client dan mengirimkan kembali pesan yang sama.
+4. Pengujian Penghentian Program
+
+Client mengetik perintah: keluar
+Hasil: Client menghentikan koneksi dan program berakhir.
+
+Status: Berhasil
+
+5. Kesimpulan

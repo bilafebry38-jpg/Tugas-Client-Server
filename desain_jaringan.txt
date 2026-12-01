@@ -69,30 +69,27 @@ Gateway         : 192.168.30.1
 DHCP digunakan untuk memberikan alamat IP secara otomatis
 kepada komputer client.
 
-Pembagian alamat DHCP:
+Pengalamatan perangkat pada simulasi Cisco:
 
 VLAN 10:
-Gateway       : 192.168.10.1
-Rentang IP    : 192.168.10.21 - 192.168.10.254
+PC0 : 192.168.10.11
+PC1 : 192.168.10.12
 
 VLAN 20:
-Gateway       : 192.168.20.1
-Rentang IP    : 192.168.20.21 - 192.168.20.254
+PC2 : 192.168.20.11
+PC3 : 192.168.20.12
 
 VLAN 30:
-Gateway       : 192.168.30.1
-Rentang IP    : 192.168.30.21 - 192.168.30.254
+PC4 : 192.168.30.13
+PC5 : 192.168.30.12
 
 8. Pengaturan DNS
 
 DNS (Domain Name System) berfungsi menerjemahkan nama
 domain menjadi alamat IP.
 
-DNS digunakan untuk mempermudah perangkat mengakses
-layanan jaringan menggunakan nama domain.
-
-Pada rancangan ini, server DNS direncanakan menggunakan
-alamat IP 192.168.10.10.
+Pada simulasi jaringan ini, alamat DNS Server
+yang digunakan adalah 192.168.30.10.
 
 9. Pengaturan NAT
 
@@ -116,10 +113,13 @@ dan VLAN 30 melalui satu koneksi trunk ke switch.
 
 11. Pengalamatan Server
 
-Nama Perangkat : Echo Server
-IP Address    : 192.168.10.10
+Nama Perangkat : Server0 (Cisco Packet Tracer)
+IP Address    : 192.168.30.11
 Subnet Mask   : 255.255.255.0
-Gateway       : 192.168.10.1
+Gateway       : 192.168.30.1
+
+Program Echo Server Python:
+IP Address    : 127.0.0.1 (pengujian lokal)
 Port Program  : 5000
 Protokol      : TCP
 
